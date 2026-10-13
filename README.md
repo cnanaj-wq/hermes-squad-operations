@@ -2,11 +2,11 @@
 
 Dépôt privé de référence pour six agents Hermes sur un VPS Hostinger dédié.
 
-## État au 13 octobre 2026
+## État au 14 octobre 2026
 
 **Hermes installé : deux conteneurs, trois profils par conteneur.** Version 0.21.7, image épinglée, instructions vérifiées et profils conservés après redémarrage.
 
-**Pas encore opérationnel pour les missions :** gateways arrêtées, fournisseurs de modèles et Telegram non connectés, dashboard non configuré. Le mode attente ne consomme pas de tokens de modèle.
+**Pas encore opérationnel pour les missions :** Codex OAuth connecté dans les deux conteneurs ; modèles attribués aux six profils. Gateways arrêtées, Telegram non connecté, dashboard non configuré. Les appels manuels consomment le quota de l’abonnement ; le mode attente seul ne lance aucun appel.
 
 Voir [état détaillé et reprise](DEPLOYMENT.md), [configuration Compose](compose.yaml) et [instructions des six rôles](agent-roles.json).
 
