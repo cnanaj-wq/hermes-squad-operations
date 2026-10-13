@@ -1,0 +1,57 @@
+{
+  "name": "hermes-squad",
+  "services": {
+    "hermes-coordination": {
+      "image": "nousresearch/hermes-agent@sha256:444b42594e7f467425872fc35e077a227d377f0fe0726bc818706d62175fad8b",
+      "container_name": "hermes-coordination",
+      "restart": "unless-stopped",
+      "command": [
+        "sleep",
+        "infinity"
+      ],
+      "volumes": [
+        "/srv/hermes/data/coordination:/opt/data"
+      ],
+      "networks": [
+        "coordination"
+      ],
+      "mem_limit": "6g",
+      "cpus": 2,
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      }
+    },
+    "hermes-operations": {
+      "image": "nousresearch/hermes-agent@sha256:444b42594e7f467425872fc35e077a227d377f0fe0726bc818706d62175fad8b",
+      "container_name": "hermes-operations",
+      "restart": "unless-stopped",
+      "command": [
+        "sleep",
+        "infinity"
+      ],
+      "volumes": [
+        "/srv/hermes/data/operations:/opt/data"
+      ],
+      "networks": [
+        "operations"
+      ],
+      "mem_limit": "6g",
+      "cpus": 2,
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      }
+    }
+  },
+  "networks": {
+    "coordination": {},
+    "operations": {}
+  }
+}
