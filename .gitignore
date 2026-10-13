@@ -1,0 +1,38 @@
+# Secrets: review content before committing
+.env
+.env.*
+!.env.example
+!.env.sample
+auth.json
+**/auth.json
+credentials*.json
+secrets/
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+# Runtime and business data
+runtime/
+data/
+volumes/
+memories/
+sessions/
+logs/
+backups/
+uploads/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+*.dump
+# Third-party media and caches
+*.mp4
+*.mov
+*.zip
+*.tar
+*.gz
+__pycache__/
+.venv/
+node_modules/
+.DS_Store
