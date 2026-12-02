@@ -1,6 +1,6 @@
 # Hermes Squad Operations
 
-Dépôt privé de référence pour six agents Hermes sur un VPS Hostinger dédié.
+Dépôt de référence pour six agents Hermes sur un VPS Hostinger dédié.
 
 ## État au 14 octobre 2026
 
